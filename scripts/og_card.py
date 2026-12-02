@@ -2,8 +2,8 @@
 """Render the ng-point social/OG cards (site/media/) in the current design.
 
 Cards are drawn from the landing page's own visual system — dark instrument
-base, faint coordinate grid, reticle logo with the < chevron in brand
-red-magenta, JetBrains Mono, hard corners, and the install box framed by the
+base, faint coordinate grid, fiducial-lock pointer logo in brand crimson-magenta
+and amber, JetBrains Mono, hard corners, and the install box framed by the
 scene's amber corner brackets with the border glint parked on it.
 
 Outputs:
@@ -32,6 +32,7 @@ TOKENS = """
       --surf-edge: #2b2b36;
       --pick: #ffc53d;
       --brand: #d40f62;
+      --brand-hi: #ff2e82;
       --grid: rgba(232, 232, 240, 0.035);
 """
 
@@ -149,13 +150,13 @@ HTML = """<!doctype html>
 <body>
   <div class="card">
     <div class="brandrow">
-      <svg width="%(logo)d" height="%(logo)d" viewBox="0 0 26 26" aria-hidden="true">
-        <circle cx="13" cy="13" r="7.5" fill="none" stroke="var(--ink)" stroke-width="1.8" />
-        <path d="M13 1.8v3.2M13 21v3.2M1.8 13h3.2M21 13h3.2"
-              stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" />
-        <path d="M15.2 9.6L11.5 13l3.7 3.4"
-              fill="none" stroke="var(--brand)" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" />
+      <svg width="%(logo)d" height="%(logo)d" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M4 11.5V4h7.5" stroke="var(--pick)" stroke-width="2.8"
+              stroke-linecap="square" stroke-linejoin="miter" />
+        <path d="M20.5 4H28v7.5M4 20.5V28h7.5" stroke="var(--ink)" stroke-width="2.8"
+              stroke-linecap="square" stroke-linejoin="miter" />
+        <path d="M9.5 9.5L28.5 16.5L19.5 19.5Z" fill="var(--brand-hi)" />
+        <path d="M9.5 9.5L19.5 19.5L16.5 28.5Z" fill="var(--brand)" />
       </svg>
       <span class="wordmark">ng-point</span>
       <span class="meta">angular 21&ndash;22<br />dev-mode only &middot; MIT</span>
@@ -210,7 +211,7 @@ def main():
 
 
 def render_touch_icon(pg):
-    """iOS home-screen icon: solid dark base, the reticle mark at 2x."""
+    """iOS home-screen icon: solid dark base, the fiducial-lock mark at 2x."""
     size = 360  # rendered at 2x, downscaled to 180 for crisp strokes
     pg.set_viewport_size({"width": size, "height": size})
     pg.set_content(f"""<!doctype html>
@@ -225,13 +226,13 @@ def render_touch_icon(pg):
   svg {{ display: block; width: 224px; height: 224px; }}
 </style></head>
 <body>
-  <svg viewBox="0 0 26 26" aria-hidden="true">
-    <circle cx="13" cy="13" r="7.5" fill="none" stroke="#e8e8f0" stroke-width="1.8" />
-    <path d="M13 1.8v3.2M13 21v3.2M1.8 13h3.2M21 13h3.2"
-          stroke="#e8e8f0" stroke-width="1.8" stroke-linecap="round" />
-    <path d="M15.2 9.6L11.5 13l3.7 3.4"
-          fill="none" stroke="#d40f62" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round" />
+  <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+    <path d="M4 11.5V4h7.5" stroke="#ffc53d" stroke-width="2.8"
+          stroke-linecap="square" stroke-linejoin="miter" />
+    <path d="M20.5 4H28v7.5M4 20.5V28h7.5" stroke="#e8e8f0" stroke-width="2.8"
+          stroke-linecap="square" stroke-linejoin="miter" />
+    <path d="M9.5 9.5L28.5 16.5L19.5 19.5Z" fill="#ff2e82" />
+    <path d="M9.5 9.5L19.5 19.5L16.5 28.5Z" fill="#d40f62" />
   </svg>
 </body></html>""")
     pg.wait_for_timeout(200)

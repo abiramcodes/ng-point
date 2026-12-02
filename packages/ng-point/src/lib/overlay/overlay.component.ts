@@ -56,7 +56,31 @@ function clamp(value: number, low: number, high: number): number {
       <header class="ng-point-head" (pointerdown)="beginDrag($event)">
         <div>
           <h2 id="ng-point-title" class="ng-point-title">
-            <span class="ng-point-mark" aria-hidden="true">❮</span>ng-point
+            <svg
+              class="ng-point-mark"
+              width="15"
+              height="15"
+              viewBox="0 0 32 32"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 11.5V4h7.5"
+                stroke="var(--ng-point-pick)"
+                stroke-width="2.8"
+                stroke-linecap="square"
+                stroke-linejoin="miter"
+              />
+              <path
+                d="M20.5 4H28v7.5M4 20.5V28h7.5"
+                stroke="currentColor"
+                stroke-width="2.8"
+                stroke-linecap="square"
+                stroke-linejoin="miter"
+              />
+              <path d="M9.5 9.5L28.5 16.5L19.5 19.5Z" fill="#FF2E82" />
+              <path d="M9.5 9.5L19.5 19.5L16.5 28.5Z" fill="#D40F62" />
+            </svg>ng-point
           </h2>
           @if (session.cards().length > 0) {
             <p class="ng-point-hint">{{ hint() }}</p>
@@ -235,7 +259,31 @@ function clamp(value: number, low: number, high: number): number {
       </footer>
     </dialog>
     <p class="ng-point-toast" [class.ng-point-toast-show]="toastText() !== ''" role="status">
-      <span class="ng-point-mark" aria-hidden="true">❮</span>{{ toastText() }}
+      <svg
+        class="ng-point-mark"
+        width="13"
+        height="13"
+        viewBox="0 0 32 32"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M4 11.5V4h7.5"
+          stroke="var(--ng-point-pick)"
+          stroke-width="2.8"
+          stroke-linecap="square"
+          stroke-linejoin="miter"
+        />
+        <path
+          d="M20.5 4H28v7.5M4 20.5V28h7.5"
+          stroke="currentColor"
+          stroke-width="2.8"
+          stroke-linecap="square"
+          stroke-linejoin="miter"
+        />
+        <path d="M9.5 9.5L28.5 16.5L19.5 19.5Z" fill="#FF2E82" />
+        <path d="M9.5 9.5L19.5 19.5L16.5 28.5Z" fill="#D40F62" />
+      </svg>{{ toastText() }}
     </p>
   `,
   styles: `
@@ -248,6 +296,7 @@ function clamp(value: number, low: number, high: number): number {
       --ng-point-muted: #8f8fa3;
       --ng-point-border: #2c2c3a;
       --ng-point-accent: #d40f62;
+      --ng-point-pick: #ffc53d;
       --ng-point-danger: #ff8080;
       --ng-point-warn: #ffb84d;
     }
@@ -286,6 +335,7 @@ function clamp(value: number, low: number, high: number): number {
         --ng-point-muted: #6a6a7e;
         --ng-point-border: #d8d8e2;
         --ng-point-accent: #d40f62;
+        --ng-point-pick: #d99100;
         --ng-point-danger: #b3261e;
         --ng-point-warn: #92600a;
       }
@@ -312,6 +362,9 @@ function clamp(value: number, low: number, high: number): number {
     }
 
     .ng-point-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       margin: 0;
       font-size: 13px;
       font-weight: 700;
@@ -319,8 +372,8 @@ function clamp(value: number, low: number, high: number): number {
     }
 
     .ng-point-mark {
-      margin-inline-end: 2px;
-      color: var(--ng-point-accent);
+      display: block;
+      flex: none;
     }
 
     .ng-point-hint,
@@ -591,6 +644,9 @@ function clamp(value: number, low: number, high: number): number {
       left: 50%;
       bottom: 20px;
       z-index: 2147483646;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       margin: 0;
       padding: 7px 12px;
       border: 1px solid var(--ng-point-border);

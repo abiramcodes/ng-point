@@ -49,7 +49,7 @@ should be driven in the demo app and probed there.
 The overlay and the landing page share one identity — a targeting console:
 
 - JetBrains Mono only, hard corners everywhere, a faint coordinate grid
-- The `<` reticle mark, brand red-magenta `#D40F62`, amber pick/lock states
+- The fiducial-lock pointer mark, brand red-magenta `#D40F62`, amber pick/lock states
 - Lowercase, terse console voice; direction over mood in copy
 - Restraint: information over chrome; spend the boldness in one place
 

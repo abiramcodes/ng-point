@@ -25,7 +25,7 @@
   <meta property="og:image:height" content="630" />
   <meta
     property="og:image:alt"
-    content="ng-point — a dark targeting-console card with the reticle logo, the headline 'One Alt+Click. Your agent is already on it.' and the npm install command framed by amber corner brackets."
+    content="ng-point — a dark targeting-console card with the fiducial-lock pointer logo, the headline 'One Alt+Click. Your agent is already on it.' and the npm install command framed by amber corner brackets."
   />
   <meta name="twitter:card" content="summary_large_image" />
   <meta
@@ -34,7 +34,7 @@
   />
   <meta
     name="twitter:image:alt"
-    content="ng-point — reticle logo, 'One Alt+Click. Your agent is already on it.' and the npm install command."
+    content="ng-point — fiducial-lock pointer logo, 'One Alt+Click. Your agent is already on it.' and the npm install command."
   />
   <meta name="color-scheme" content="light dark" />
   <script>
@@ -47,10 +47,8 @@
   </script>
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F4F0" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0A0F" />
-  <link
-    rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ffffff' stroke-width='6.5'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2317171F' stroke-width='2.8'/%3E%3Cpath d='M16 1v6M16 25v6M1 16h6M25 16h6' stroke='%23ffffff' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M16 1v6M16 25v6M1 16h6M25 16h6' stroke='%2317171F' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpath d='M18.8 11.6L14.2 16l4.6 4.4' fill='none' stroke='%23ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M18.8 11.6L14.2 16l4.6 4.4' fill='none' stroke='%23D40F62' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-  />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="media/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -89,11 +87,11 @@
       --grid-l: rgba(23, 23, 31, 0.045);
       --grid-d: rgba(232, 232, 240, 0.035);
 
-      /* cursor: the brand mark as a native cursor */
-      --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 22 22'%3E%3Ccircle cx='11' cy='11' r='7' fill='none' stroke='%23ffffff' stroke-width='4.4'/%3E%3Ccircle cx='11' cy='11' r='7' fill='none' stroke='%2317171F' stroke-width='1.9'/%3E%3Cpath d='M12.8 8.6L9.2 11l3.6 2.4' fill='none' stroke='%23ffffff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M12.8 8.6L9.2 11l3.6 2.4' fill='none' stroke='%23D40F62' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
-        11 11, crosshair;
-      --cursor-hot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='7.5' fill='none' stroke='%23ffffff' stroke-width='4.4'/%3E%3Ccircle cx='12' cy='12' r='7.5' fill='none' stroke='%23E6A100' stroke-width='2'/%3E%3Cpath d='M13.8 9.4L9.8 12l4 2.6' fill='none' stroke='%23ffffff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M13.8 9.4L9.8 12l4 2.6' fill='none' stroke='%23D40F62' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
-        12 12, pointer;
+      /* cursor: the fiducial-lock brand mark as a native cursor */
+      --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 32 32' fill='none'%3E%3Cpath d='M4 11.5V4h7.5M20.5 4H28v7.5M4 20.5V28h7.5' stroke='%23ffffff' stroke-width='5.4' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M4 11.5V4h7.5' stroke='%23E6A100' stroke-width='2.8' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M20.5 4H28v7.5M4 20.5V28h7.5' stroke='%2317171F' stroke-width='2.8' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M9.5 9.5L28.5 16.5L19.5 19.5L16.5 28.5Z' fill='%23ffffff' stroke='%23ffffff' stroke-width='2.6' stroke-linejoin='miter'/%3E%3Cpath d='M9.5 9.5L28.5 16.5L19.5 19.5Z' fill='%23FF2E82'/%3E%3Cpath d='M9.5 9.5L19.5 19.5L16.5 28.5Z' fill='%23D40F62'/%3E%3C/svg%3E")
+        7 7, crosshair;
+      --cursor-hot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 32 32' fill='none'%3E%3Cpath d='M4 11.5V4h7.5M20.5 4H28v7.5M4 20.5V28h7.5' stroke='%23ffffff' stroke-width='5.4' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M4 11.5V4h7.5M20.5 4H28v7.5M4 20.5V28h7.5' stroke='%23E6A100' stroke-width='2.8' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M9.5 9.5L28.5 16.5L19.5 19.5L16.5 28.5Z' fill='%23ffffff' stroke='%23ffffff' stroke-width='2.6' stroke-linejoin='miter'/%3E%3Cpath d='M9.5 9.5L28.5 16.5L19.5 19.5Z' fill='%23FF2E82'/%3E%3Cpath d='M9.5 9.5L19.5 19.5L16.5 28.5Z' fill='%23D40F62'/%3E%3C/svg%3E")
+        7 7, pointer;
 
       /* fallback for browsers without light-dark() */
       --bg: var(--bg-l);
@@ -875,7 +873,7 @@
 
     /* ---- Alt+Click preview: the package's real overlay, as a demo ----
        Same construction as the shipped panel: non-modal <dialog> + .show(),
-       hard corners, ghost actions, borderless inset fields, the ❮ mark and
+       hard corners, ghost actions, borderless inset fields, the fiducial-lock mark and
        the brand accent on the active card. Panel colors are the package's
        palette, mapped through light-dark() so the preview follows the
        page's chosen scheme. */
@@ -960,14 +958,17 @@
       user-select: none;
     }
     .demo-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       margin: 0;
       font-size: 13px;
       font-weight: 700;
       letter-spacing: 0.4px;
     }
     .demo-mark {
-      margin-inline-end: 2px;
-      color: var(--pnl-accent);
+      display: block;
+      flex: none;
     }
     .demo-hint {
       margin: 3px 0 0;
@@ -1315,22 +1316,23 @@
   <header class="top">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="ng-point home">
-        <svg width="22" height="22" viewBox="0 0 26 26" aria-hidden="true">
-          <circle cx="13" cy="13" r="7.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path
-            d="M13 1.8v3.2M13 21v3.2M1.8 13h3.2M21 13h3.2"
+            d="M4 11.5V4h7.5"
+            stroke="var(--glint)"
+            stroke-width="2.8"
+            stroke-linecap="square"
+            stroke-linejoin="miter"
+          />
+          <path
+            d="M20.5 4H28v7.5M4 20.5V28h7.5"
             stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
+            stroke-width="2.8"
+            stroke-linecap="square"
+            stroke-linejoin="miter"
           />
-          <path
-            d="M15.2 9.6L11.5 13l3.7 3.4"
-            fill="none"
-            stroke="#D40F62"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          />
+          <path d="M9.5 9.5L28.5 16.5L19.5 19.5Z" fill="#FF2E82" />
+          <path d="M9.5 9.5L19.5 19.5L16.5 28.5Z" fill="#D40F62" />
         </svg>
         ng-point
       </a>
@@ -1673,7 +1675,24 @@ export const appConfig: ApplicationConfig = {
     <header class="demo-head" id="demo-drag">
       <div>
         <h3 class="demo-title" id="demo-title">
-          <span class="demo-mark" aria-hidden="true">❮</span>ng-point
+          <svg class="demo-mark" width="15" height="15" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path
+              d="M4 11.5V4h7.5"
+              stroke="var(--glint)"
+              stroke-width="2.8"
+              stroke-linecap="square"
+              stroke-linejoin="miter"
+            />
+            <path
+              d="M20.5 4H28v7.5M4 20.5V28h7.5"
+              stroke="currentColor"
+              stroke-width="2.8"
+              stroke-linecap="square"
+              stroke-linejoin="miter"
+            />
+            <path d="M9.5 9.5L28.5 16.5L19.5 19.5Z" fill="#FF2E82" />
+            <path d="M9.5 9.5L19.5 19.5L16.5 28.5Z" fill="#D40F62" />
+          </svg>ng-point
         </h3>
         <p class="demo-hint">Alt+click pick · Alt+shift+click add · enter copy · esc</p>
       </div>
