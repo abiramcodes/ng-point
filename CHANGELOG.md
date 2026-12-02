@@ -2,6 +2,12 @@
 
 All notable changes to `@abiramcodes/ng-point` are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/), and versioning follows [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] - 2026-12-03
+
+### Changed
+
+- **Updated brand mark in the dev-mode overlay.** Replaced the `❮` glyph in the panel header and post-copy toast with the new inline fiducial-lock SVG logo (hard-corner targeting brackets with the crimson-magenta pointer dart and theme-aware amber corner lock). Zero runtime dependencies; production builds still fold the entire overlay away.
+
 ## [1.1.0] - 2026-11-24
 
 ### Added
